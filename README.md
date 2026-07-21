@@ -28,9 +28,14 @@ SoloHQ installs as one free plugin: `core` sets up your vault, your memory, and 
    ```
 
 5. The SoloHQ marketplace appears with the **core** plugin. Click the **+** next to it to install.
-6. Start a new conversation and type `/os-setup` (or just say "set up SoloHQ").
+6. Create a **brand-new empty folder** named `Vault` (Mac: in Finder; PC: in File Explorer). This folder becomes your SoloHQ home.
+7. Start a new conversation, point it at that folder, and type `/os-setup` (or just say "set up SoloHQ").
+
+> **Always set up in a fresh, empty folder.** Don't run `/os-setup` in Documents, your desktop, or an existing project folder; the setup builds your vault right where you run it.
 
 > **Install only from the SoloHQ list you just added.** The plugin browser also shows Anthropic's own tiles with similar-sounding names (like `setup-cowork` and `cowork-plugin-management`). Those are not SoloHQ. The one you want is **core**, listed under the marketplace you added in step 4.
+
+> **Already using Claude with plugins, skills, or memory?** Nothing you have is touched. SoloHQ installs as one more plugin alongside the rest, and your other projects and Claude's existing memory stay exactly where they are. Inside the vault, your assistant starts with a fresh memory on purpose; the setup interview is how it gets to know you.
 
 ### Claude Code (terminal)
 
@@ -39,7 +44,7 @@ SoloHQ installs as one free plugin: `core` sets up your vault, your memory, and 
 /plugin install core@solohq
 ```
 
-Then run `/os-setup`.
+Then create a brand-new empty folder named `Vault`, `cd` into it, and run `/os-setup`.
 
 ### Updating SoloHQ
 

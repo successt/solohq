@@ -93,16 +93,15 @@ Read each reference file and write it to the corresponding local path. The refer
 |---|---|
 | `references/claude-md-template.md` | `./CLAUDE.md` |
 
-**Per-folder routing indexes** (every major folder gets its own `CLAUDE.md`, matches production vault convention):
+**Per-folder starter indexes** (each major folder gets a stub `_INDEX.md`, the source of truth for that folder's contents; it grows as the vault fills, per CLAUDE.md Rule 17). Do NOT create per-folder `CLAUDE.md` files; the root `CLAUDE.md` already carries all routing rules, and folder-level `_INDEX.md` matches the production vault convention.
 
 | Reference File | Creates at Local Path |
 |---|---|
-| `references/claude-md-context.md` | `./Context/CLAUDE.md` |
-| `references/claude-md-projects.md` | `./Projects/CLAUDE.md` |
-| `references/claude-md-daily.md` | `./Daily/CLAUDE.md` |
-| `references/claude-md-intelligence.md` | `./Intelligence/CLAUDE.md` |
-| `references/claude-md-resources.md` | `./Resources/CLAUDE.md` |
-| `references/claude-md-skills.md` | `./Skills/CLAUDE.md` |
+| `references/index-context.md` | `./Context/_INDEX.md` |
+| `references/index-projects.md` | `./Projects/_INDEX.md` |
+| `references/index-intelligence.md` | `./Intelligence/_INDEX.md` |
+| `references/index-resources.md` | `./Resources/_INDEX.md` |
+| `references/index-skills.md` | `./Skills/_INDEX.md` |
 
 For each row: read the reference file, then write its content to the local path.
 
