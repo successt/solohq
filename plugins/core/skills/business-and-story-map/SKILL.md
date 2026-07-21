@@ -1,7 +1,7 @@
 ---
 name: business-and-story-map
 description: Part 2 of the member onboarding. Builds on the voice profile from Part 1 (Find Your Voice) to go deep on the member's business, their real story, and the honest gaps holding them back, then produces a usable fix in their own voice. Use when a member says "go deeper", "map my business", "tell my story", "audit my offer", "part 2", or runs onboarding after their voice is already captured. Interview-driven, loads the member's existing voice files first, and enriches their vault. Free, like Part 1.
-allowed-tools: Bash, Read, Write, Edit, WebFetch, AskUserQuestion
+allowed-tools: Bash, Read, Write, Edit, WebFetch
 ---
 
 # Map Your Business & Story (Part 2)

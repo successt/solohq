@@ -25,7 +25,7 @@ Every piece of info has a home. No catch-all.
 | Org structure, company info, products | `Context/organization.md` |
 | Strategy, OKRs, quarterly goals | `Context/strategy.md` |
 | Services, products, revenue lines | `Context/services.md` |
-| ICP / customer profile | `Context/icp.md` |
+| ICP / customer profile | `Context/ideal-client.md` |
 | Customer pain points | `Context/pain-points.md` |
 | Tool stack, integrations | `Context/infrastructure.md` |
 | Brand voice, tone, messaging | `Context/brand.md` |

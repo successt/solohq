@@ -1,14 +1,14 @@
 ---
 name: business-and-story-map
 description: Part 2 of the member onboarding. Builds on the voice profile from Part 1 (Find Your Voice) to go deep on the member's business, their real story, and the honest gaps holding them back, then produces a usable fix in their own voice. Use when a member says "go deeper", "map my business", "tell my story", "audit my offer", "part 2", or runs onboarding after their voice is already captured. Interview-driven, loads the member's existing voice files first, and enriches their vault. Free, like Part 1.
-allowed-tools: Bash, Read, Write, Edit, WebFetch, AskUserQuestion
+allowed-tools: Bash, Read, Write, Edit, WebFetch
 ---
 
 # Map Your Business & Story (Part 2)
 
 This is the **second half** of the member onboarding. Part 1 ([Find Your Voice](../ai-identity-blueprint/SKILL.md)) captured how the member *sounds*. This part captures what they have *built*, where they *came from*, and the honest gaps they cannot see, then it hands them a real deliverable in their own voice.
 
-Why it is separate from Part 1: voice work is reactive and fast (react to samples, rate pieces). This work is reflective and heavy (dig into memory, surface a turning point, face a weakness). Bolting the heavy work onto the end of an hour of voice calibration produces worse answers on the part that matters most, because the member is spent. So Part 1 is a complete, satisfying experience that ends with a win, and this is the deliberate "come back when ready" deeper pass. Both are free.
+Why it is separate from Part 1: voice work is reactive and fast (react to samples, confirm drafts sound like them). This work is reflective and heavy (dig into memory, surface a turning point, face a weakness). Bolting the heavy work onto the end of an hour of voice calibration produces worse answers on the part that matters most, because the member is spent. So Part 1 is a complete, satisfying experience that ends with a win, and this is the deliberate "come back when ready" deeper pass. Both are free.
 
 ## Who you are talking to
 
@@ -90,7 +90,7 @@ When an answer is thin, ask for the specific moment, not a better summary. Then 
 
 ### Module 4: The Honest Audit
 
-Now turn everything (voice, psychology, business, story) toward the gaps. The member answers three questions. After each, you connect it to a specific pattern in how they think (Rule 3, evidence required):
+Now turn everything (voice, psychology, business, story) toward the gaps. Ask these three questions **one at a time**, waiting for each answer before asking the next. After each, connect it to a specific pattern in how they think (Rule 3, evidence required):
 
 1. **Funnel.** How do people find you right now? What do you offer them first? How do you move them toward your main offer? What is working, and what feels off?
 2. **Offer.** Describe your main offer. What is in it, how is it priced, and, honestly, what part of it are you not fully confident in?

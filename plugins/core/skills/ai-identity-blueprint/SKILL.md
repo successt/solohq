@@ -1,7 +1,7 @@
 ---
 name: ai-identity-blueprint
 description: Build the member's AI Identity Blueprint, a deep profile of how they communicate, what they have built, and who they serve, so every future AI conversation already knows them. Use when a member says "set up my blueprint", "make the AI know me", "build my identity", "do my onboarding", "imprint", "teach the AI my voice", or runs first-time setup. Interview-driven, reads the member's real writing when available, and writes the result to their own vault. This is the free first taste of the system.
-allowed-tools: Bash, Read, Write, Edit, WebFetch, AskUserQuestion
+allowed-tools: Bash, Read, Write, Edit, WebFetch
 ---
 
 # AI Identity Blueprint
@@ -75,7 +75,7 @@ Then tell them what you noticed, especially the things they did not self-report.
 
 ### Phase 4, Fill the gaps with stories
 
-Use what you found as the opening, not a blank page: *"From your writing, you seem to [X]. True?"* Confirm, correct, deepen. When an answer is short, ask for the specific story behind it. Voice lives in stories.
+Use what you found as the opening, not a blank page: *"From your writing, you seem to have a specific pattern. True?"* Confirm, correct, deepen. When an answer is short, ask for the specific story behind it. Voice lives in stories.
 
 Ask these, in their own words, woven in naturally rather than fired off as a list:
 

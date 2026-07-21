@@ -1,7 +1,7 @@
 ---
 name: ai-identity-blueprint
 description: Build the member's AI Identity Blueprint, a deep profile of how they communicate, what they have built, and who they serve, so every future AI conversation already knows them. Use when a member says "set up my blueprint", "make the AI know me", "build my identity", "do my onboarding", "imprint", "teach the AI my voice", or runs first-time setup. Interview-driven, reads the member's real writing when available, and writes the result to their own vault. This is the free first taste of the system.
-allowed-tools: Bash, Read, Write, Edit, WebFetch, AskUserQuestion
+allowed-tools: Bash, Read, Write, Edit, WebFetch
 ---
 
 # AI Identity Blueprint
@@ -75,7 +75,7 @@ Then tell them what you noticed, especially the things they did not self-report.
 
 ### Phase 4, Fill the gaps with stories
 
-Use what you found as the opening, not a blank page: *"From your writing, you seem to [X]. True?"* Confirm, correct, deepen. When an answer is short, ask for the specific story behind it. Voice lives in stories.
+Use what you found as the opening, not a blank page: *"From your writing, you seem to have a specific pattern. True?"* Confirm, correct, deepen. When an answer is short, ask for the specific story behind it. Voice lives in stories.
 
 Ask these, in their own words, woven in naturally rather than fired off as a list:
 
@@ -87,7 +87,7 @@ Ask these, in their own words, woven in naturally rather than fired off as a lis
 
 ### Phase 5, Prove it (this is the part that sells the system)
 
-Generate five short pieces in their voice, across very different moods:
+Write five short pieces in their voice, across very different moods:
 
 1. The opening of a marketing email.
 2. A reply to a frustrated client.
@@ -95,7 +95,16 @@ Generate five short pieces in their voice, across very different moods:
 4. A piece of honest, caring criticism to someone they work with.
 5. A personal thank-you to someone who shaped their life.
 
-Have them rate each one to ten. Ask what is right and what is off. Adjust until every piece lands at eight or higher. If one falls below six, dig in, the misses teach more than the hits.
+**One at a time. Never show them all at once.**
+
+Show piece one, then ask a single plain question: **"Does this sound like you?"** Nothing else. Do not ask for a score, do not ask them to rate it out of ten, and do not stack multiple drafts into one message waiting for a batch of answers.
+
+- **If they say yes**, say so briefly and move to the next piece.
+- **If they say no**, or anything short of a clear yes, ask: **"What's off?"** Take the correction, rewrite that same piece, and show it again. Repeat until they say it sounds like them. Only then move on.
+
+Do not move to the next piece until the current one is a yes. A member who says "close enough" to five mediocre drafts teaches you nothing; a member who corrects one draft three times has just handed you their actual voice.
+
+Why not a rating: a number gives you nothing to act on. "It's a 6" cannot be turned into a change, but "too formal, I'd never open with Dear" can. The corrections are the entire point of this phase, so ask the question that produces them. Feed every correction straight into the voice profile.
 
 Then show them the proof: the **same message written in generic AI voice next to their calibrated voice.** When they see the gap, the extraction has earned their trust.
 
